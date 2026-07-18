@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "defaults": {
+    "charset": "utf-8",
+    "end_of_line": "lf",
+    "insert_final_newline": true,
+    "trim_trailing_whitespace": true,
+    "indent_style": "space",
+    "indent_size": 2
+  },
+  "overrides": [
+    {
+      "pattern": "*.{py,pyi}",
+      "indent_size": 4,
+      "max_line_length": 100
+    },
+    {
+      "pattern": "*.rs",
+      "indent_size": 4,
+      "max_line_length": 100
+    },
+    {
+      "pattern": "*.{go,mod}",
+      "indent_style": "tab"
+    },
+    {
+      "pattern": "Makefile",
+      "indent_style": "tab"
+    },
+    {
+      "pattern": "*.md",
+      "trim_trailing_whitespace": false
+    }
+  ],
+  "skip_extensions": [
+    ".png",
+    ".jpg",
+    ".jpeg",
+    ".gif",
+    ".ico",
+    ".zip",
+    ".gz",
+    ".pdf"
+  ]
+}
